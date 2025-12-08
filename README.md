@@ -2,6 +2,8 @@
 
 A clean, modern calculator web application built with vanilla JavaScript. Designed to be easily expandable with new features and operations.
 
+Perfect for learning web development and experimenting with Claude Code!
+
 ## Features
 
 - **Basic Operations**: Addition, subtraction, multiplication, division
